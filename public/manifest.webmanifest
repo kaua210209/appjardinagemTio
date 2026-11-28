@@ -1,0 +1,17 @@
+{
+  "name": "Agenda Jardinagem",
+  "short_name": "Agenda Jardinagem",
+  "description": "Agenda de clientes e relatório financeiro para jardinagem",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#7f9650",
+  "icons": [
+    {
+      "src": "/logo-jardinagem.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
